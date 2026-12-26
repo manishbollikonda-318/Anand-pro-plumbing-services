@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anandproplumbing.in/sitemap.xml
+Sitemap: https://anandh-pro-services.netlify.app/sitemap.xml
